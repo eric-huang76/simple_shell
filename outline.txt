@@ -1,0 +1,23 @@
+[purpose]
+- create a working shell that is able to execute processes in the foreground and background alongside a simple history
+function that allows the user to see and recall previously called user inputs
+
+[display]
+- utilizes pwd / getcwd in order to continuosly print the current working directory
+
+[executing processes in the foreground and background]
+- must first utilize a tokenizer to parse user inputs
+	- must check if the input is valid
+- uses fork and getpid to create child processes to run
+- must also implement a zombie harvester to deal with processes that runs in the background
+
+[internal commands]
+- cd : must correctly switch directories, same for...
+	- cd ..
+	- cd ~
+
+[history features]
+- store up to 25 of the users most recent inputs
+- doesn't store empty inputs
+- is able to be displayed via input "hist"
+- !! : reruns the most recently ran input
